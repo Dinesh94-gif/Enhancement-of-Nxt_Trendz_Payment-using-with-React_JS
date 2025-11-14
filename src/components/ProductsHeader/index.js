@@ -1,3 +1,4 @@
+// Write your code here
 import {BsFilterRight} from 'react-icons/bs'
 
 import './index.css'

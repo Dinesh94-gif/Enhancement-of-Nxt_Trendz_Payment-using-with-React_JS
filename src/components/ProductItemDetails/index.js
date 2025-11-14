@@ -1,3 +1,4 @@
+// Write your code here
 import {Component} from 'react'
 import {Link} from 'react-router-dom'
 import Cookies from 'js-cookie'
@@ -7,6 +8,7 @@ import {BsPlusSquare, BsDashSquare} from 'react-icons/bs'
 import CartContext from '../../context/CartContext'
 
 import Header from '../Header'
+
 import SimilarProductItem from '../SimilarProductItem'
 
 import './index.css'
